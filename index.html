@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise-layer" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="#home">IKRAR MUHAMMAD ASYTAR</a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-horizon"></div>
+        <div class="hero-orbit"></div>
+        <div class="hero-mark">07-09</div>
+        <div class="hero-code">
+          <span>SYS.PORTFOLIO</span>
+          <span>ARCHIVE: STUDENT WORK</span>
+          <span>STATUS: READY</span>
+        </div>
+      </div>
+      <div class="hero-content reveal">
+        <!-- CHANGE TITLE HERE -->
+        <p class="eyebrow">Grade 7-9 School Projects</p>
+        <h1>Hey, welcome to my website</h1>
+        <p class="hero-subtitle">Here you will see my journey and my projects from the past 3 years.</p>
+        <p class="hero-intro">This page highlights the work I created, tested, presented, and reflected on during middle school.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#projects">View Projects</a>
+          <a class="secondary-button" href="#about">About Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about section">
+      <div class="about-layout reveal">
+        <div class="about-photo-wrap">
+          <!-- CHANGE IMAGE HERE: replace profile-placeholder.jpg with your own picture in the images folder -->
+          <img class="about-photo" src="images/profile.jpg" alt="Ikrar Muhammad Asytar">
+        </div>
+        <div class="about-content">
+          <p class="eyebrow">About Me</p>
+          <!-- CHANGE TITLE HERE -->
+          <h2>Middle School Builder</h2>
+          <!-- CHANGE SUMMARY HERE -->
+          <p>I'm a student who likes building things and trying out different ideas. Over the past few years, I've worked on projects from engineering and robotics to creative and writing work. I enjoy figuring things out, improving my skills, and I want to share with you the things I have made.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Selected Work</p>
+        <h2>Projects</h2>
+      </div>
+
+      <div class="filter-tabs reveal" aria-label="Project category filters">
+        <button class="filter-tab active" type="button" data-filter="all">All</button>
+        <button class="filter-tab" type="button" data-filter="engineering">Engineering &amp; FTC</button>
+        <button class="filter-tab" type="button" data-filter="entrepreneurship">Entrepreneurship</button>
+        <button class="filter-tab" type="button" data-filter="arts">Arts</button>
+        <button class="filter-tab" type="button" data-filter="science">Science</button>
+        <button class="filter-tab" type="button" data-filter="writing">Writing</button>
+        <button class="filter-tab" type="button" data-filter="personal">Personal</button>
+      </div>
+
+      <div class="project-grid" id="projectGrid">
+        <!-- PROJECT CARDS ARE CREATED IN script.js -->
+        <!-- ADD NEW PROJECT HERE: open script.js and copy one project block inside the projects list -->
+      </div>
+    </section>
+
+    <section id="contact" class="contact section">
+      <div class="contact-panel reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Get In Touch</h2>
+        <p>Thank you for visiting my portfolio. You can contact me by email for questions about my projects, school work, or portfolio.</p>
+        <a class="secondary-button" href="mailto:ikrarm.asytar@gmail.com">ikrarm.asytar@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-overlay" id="projectModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="Close project modal">&times;</button>
+      <!-- CHANGE IMAGE HERE: modal image updates automatically from each project card -->
+      <img class="modal-image" src="images/project-placeholder.jpg" alt="">
+      <div class="modal-content">
+        <span class="modal-grade">Grade 9</span>
+        <!-- CHANGE TITLE HERE: modal title updates automatically from each project card -->
+        <h2 id="modalTitle">Project Title</h2>
+        <div class="modal-section">
+          <h3>About Project</h3>
+          <!-- CHANGE ABOUT PROJECT HERE: this updates automatically from each project in script.js -->
+          <p class="modal-about">Project explanation goes here.</p>
+        </div>
+        <!-- CHANGE GOOGLE DRIVE LINK HERE: update each card's data-link attribute -->
+        <a class="primary-button modal-link" href="https://drive.google.com" target="_blank" rel="noopener noreferrer">View Full Project</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
